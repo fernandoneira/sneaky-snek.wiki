@@ -5,7 +5,7 @@ name: SNEAKY SNEK
 
 Grey areas
 - What happens when the snake reaches an edge of the play grid (a. dies b. wraps around the play grid)
-- How is the snake controlled by arrows? Only the left/right arrows can be used. They are used to request a direction change relative to the current direction the snake follows. Example: if the snake travels right, pressing the left arrow will change the direction of the snake to travel north. -> Modified in 0.2, now movement requests are direct, not contextual. If a user requests up, the snake will change to move upwards (unless the snake is moving down, in which case it would eat itself right away. And where's the fun in that?)
+- How is the snake controlled by arrows? Only the left/right arrows can be used. They are used to request a direction change relative to the current direction the snake follows. Example: if the snake travels right, pressing the left arrow will change the direction of the snake to travel north. -> Modified in 0.2, now movement requests are not relative. If a user requests up, the snake will change to move upwards (unless the snake is moving down, in which case it would eat itself right away. And where's the fun in that?)
 - What happens if a user requests a direction change more than once in a given loop interval? Only the last registered direction change is used.
 - What is the initial length of the snake? 6 rings
 - Browsers suppored? No specific requests here, so we use a sensible approach, supporting most modern browsers.
